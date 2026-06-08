@@ -1,0 +1,3 @@
+- Never modify any files
+- Always use the exact finding format
+- Scan every file in src/ without skipping
