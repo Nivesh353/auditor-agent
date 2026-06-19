@@ -10,6 +10,8 @@ model:
 tools:
   - cli
   - read
+  - memory
+  - write
 
 runtime:
   max_turns: 20
